@@ -1,21 +1,27 @@
 from fastapi import FastAPI
 
+from app.core.config import settings
+
 app = FastAPI(
-    title="Knowlex AI",
+    title=settings.APP_NAME,
     description="Enterprise Knowledge Intelligence Platform",
-    version="0.1.0",
+    version=settings.APP_VERSION,
+    debug=settings.DEBUG,
 )
 
 
 @app.get("/")
 def home():
     return {
-        "message": "Welcome to Knowlex AI",
+        "message": f"Welcome to {settings.APP_NAME}",
         "status": "running",
-        "version": "0.1.0",
+        "version": settings.APP_VERSION,
     }
 
 
 @app.get("/health")
 def health_check():
-    return {"status": "healthy"}
+    return {
+        "status": "healthy",
+        "application": settings.APP_NAME,
+    }
