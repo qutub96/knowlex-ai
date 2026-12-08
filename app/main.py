@@ -1,8 +1,8 @@
-
 from fastapi import FastAPI
 
 from app.core.config import settings
 from app.api.routes.auth import router as auth_router
+from app.api.routes.workspaces import router as workspaces_router
 
 
 app = FastAPI(
@@ -14,6 +14,7 @@ app = FastAPI(
 
 
 app.include_router(auth_router)
+app.include_router(workspaces_router)
 
 
 @app.get("/")
