@@ -25,4 +25,4 @@ def test_api_documentation():
     response = client.get("/openapi.json")
 
     assert response.status_code == 200
-    assert response.json()["info"]["title"] == "Knowlex AI"
+    assert response.json()["info"]["title"] == "Knowlex AI" 
