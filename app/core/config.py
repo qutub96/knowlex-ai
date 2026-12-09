@@ -8,10 +8,13 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str = "sqlite:///./knowlex.db"
 
+    STORAGE_BACKEND: str = "local"
+    LOCAL_STORAGE_PATH: str = "./storage/documents"
+
     SECRET_KEY: str = "change-this-development-secret"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
 
-    model_config = SettingsConfigDict(
+model_config = SettingsConfigDict(
         env_file=".env",
         env_file_encoding="utf-8",
         case_sensitive=True,
