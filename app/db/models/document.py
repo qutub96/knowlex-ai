@@ -1,3 +1,4 @@
+
 from datetime import datetime, timezone
 
 from sqlalchemy import DateTime, ForeignKey, Integer, String
@@ -9,22 +10,38 @@ from app.db.session import Base
 class Document(Base):
     __tablename__ = "documents"
 
-    id: Mapped[int] = mapped_column(Integer, primary_key=True, index=True)
+    id: Mapped[int] = mapped_column(
+        Integer,
+        primary_key=True,
+        index=True,
+    )
 
     filename: Mapped[str] = mapped_column(
-        String(255), nullable=False
+        String(255),
+        nullable=False,
+    )
+
+    storage_key: Mapped[str] = mapped_column(
+        String(255),
+        unique=True,
+        index=True,
+        nullable=False,
     )
 
     file_type: Mapped[str] = mapped_column(
-        String(50), nullable=False
+        String(50),
+        nullable=False,
     )
 
     file_size: Mapped[int] = mapped_column(
-        Integer, nullable=False
+        Integer,
+        nullable=False,
     )
 
     status: Mapped[str] = mapped_column(
-        String(30), default="uploaded", nullable=False
+        String(30),
+        default="uploaded",
+        nullable=False,
     )
 
     workspace_id: Mapped[int] = mapped_column(

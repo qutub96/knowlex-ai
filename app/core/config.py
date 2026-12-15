@@ -11,6 +11,7 @@ class Settings(BaseSettings):
 
     STORAGE_BACKEND: str = "local"
     LOCAL_STORAGE_PATH: str = "./storage/documents"
+    MAX_UPLOAD_SIZE_BYTES: int = 10 * 1024 * 1024
 
     SECRET_KEY: str = "change-this-development-secret"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 30
