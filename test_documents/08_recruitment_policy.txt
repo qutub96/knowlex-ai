@@ -1,0 +1,212 @@
+################################################################################
+#  HUMAN RESOURCES RECRUITMENT POLICY
+#  Vantage Rail Systems Pvt. Ltd.
+################################################################################
+
+Document ID   : VRS-HR-RP-2026-008
+Version       : 2.1
+Effective     : 01/07/2026  (DD/MM/YYYY)
+Review date   : 2027-07-01
+Owner         : Head of Talent Acquisition, Sadia Mirza-Calloway
+Approved by   : Executive HR Committee, minute reference EHC-2026-06-17
+Applies to    : All permanent and fixed-term vacancies in Pakistan, UAE and UK
+
+
+TABLE OF CONTENTS
+-----------------
+  1.  Purpose and Principles
+  2.  Definitions
+  3.  Workforce Planning and Requisition Approval
+  4.  Advertising and Sourcing
+  5.  Selection Process
+  6.  Offers, Salary Bands and Referral Rewards
+  7.  Pre-Employment Checks
+  8.  Onboarding
+  9.  Records and Data Protection
+  10. Exceptions and Review
+
+
+1.  PURPOSE AND PRINCIPLES
+==========================
+
+1.1  This policy sets out how Vantage Rail Systems Pvt. Ltd. ("Vantage", "the
+     Company") attracts, selects and appoints employees. It exists to ensure
+     that every appointment is fair, transparent, legally compliant and based
+     on merit.
+
+1.2  The Company is committed to the following principles:
+
+     (a) Merit - candidates are assessed solely on skills, experience and
+         potential to do the job.
+     (b) Equal opportunity - no applicant receives less favourable treatment
+         because of gender, age, religion, ethnicity, disability, marital
+         status or any other protected characteristic.
+     (c) Transparency - applicants are told how the process works and what the
+         timelines are.
+     (d) Confidentiality - applicant data is used only for recruitment.
+
+NOTE: Where local law is stricter than this policy (for example, UAE Labour
+Law or UK equality legislation), local law prevails.
+
+
+2.  DEFINITIONS
+===============
+
+  ATS ........ Applicant Tracking System (Vantage Talent Hub)
+  HRBP ....... Human Resources Business Partner
+  JD ......... Job Description
+  Requisition  A formal request to fill a vacancy, raised in the ATS
+  Band ....... Salary grade, from B1 (entry) to B8 (executive)
+  TTH ........ Time-to-hire, measured from requisition approval to offer accepted
+
+
+
+3.  WORKFORCE PLANNING AND REQUISITION APPROVAL
+===============================================
+
+3.1  Hiring managers submit an annual headcount plan by 30 November. Vacancies
+     outside the plan require a business case.
+
+3.2  Each requisition must include a JD, the proposed band, the budget code and
+     the justification (new role / replacement). Approval levels are:
+
+     Band       Approver                          Max. approval time
+     --------   -------------------------------   ------------------
+     B1 - B3    Department Head                   3 working days
+     B4 - B6    Department Head + HRBP            5 working days
+     B7 - B8    Chief Executive Officer           10 working days
+
+3.3  A requisition lapses if no candidate has been interviewed within 90 days.
+
+
+4.  ADVERTISING AND SOURCING
+============================
+
+4.1  All vacancies are posted internally for a minimum of 5 working days before
+     (or at the same time as) external advertising. Internal candidates who meet
+     the minimum criteria are guaranteed an interview.
+
+4.2  External channels include the Company careers page, professional networks
+     (LinkedIn), university partnerships (NUST, LUMS, FAST-NUCES) and approved
+     recruitment agencies. Agencies must hold a signed Master Service Agreement;
+     the fee must not exceed 15% of first-year base salary (e.g. PKR 450,000 on
+     a PKR 3,000,000 salary).
+
+4.3  Job advertisements must describe the role accurately and must not contain
+     discriminatory wording such as "young", "male only" or "fresh graduates
+     only", unless the role is a formally designated graduate programme.
+
+
+
+5.  SELECTION PROCESS
+=====================
+
+5.1  Standard stages (adapt as needed by band):
+
+     Step 1 .... Application (résumé) screening against the JD (ATS + recruiter)
+     Step 2 .... Phone or video screen (30 minutes)
+     Step 3 .... Technical or skills assessment
+     Step 4 .... Structured panel interview (minimum 2 interviewers)
+     Step 5 .... Final interview for B6 and above
+     Step 6 .... Reference checks and offer
+
+5.2  Every interview panel must use the standard scorecard. Each competency is
+     rated from 1 (does not meet) to 5 (outstanding):
+
+     Competency                 Weight
+     -------------------------  ------
+     Technical / role skills      40%
+     Problem solving              20%
+     Communication                15%
+     Teamwork and values          15%
+     Learning agility             10%
+     -------------------------  ------
+     TOTAL                       100%
+
+     A candidate must score at least 3.2 weighted average to proceed.
+
+5.3  Interviewers must record notes against the scorecard within 24 hours.
+     Panel members must declare any personal relationship with a candidate
+     before the interview; the HRBP will decide whether they must withdraw.
+
+WARNING: Questions about marital status, pregnancy, religion or family plans
+are strictly prohibited in any interview. Violations will be treated as
+misconduct under the Disciplinary Policy.
+
+
+
+6.  OFFERS, SALARY BANDS AND REFERRAL REWARDS
+=============================================
+
+6.1  Offers are made in writing by HR after approval by the hiring manager. The
+     target time-to-hire is 42 days; the 2025 average was 47 days.
+
+6.2  Salary bands (annual base, Pakistan office; for reference only):
+
+     Band   Minimum (PKR)   Maximum (PKR)   Approx. USD range
+     ----   -------------   -------------   -----------------
+     B1        960,000       1,440,000       $3,447 - $5,171
+     B2      1,400,000       2,100,000       $5,027 - $7,540
+     B3      2,000,000       3,000,000       $7,181 - $10,772
+     B4      2,900,000       4,350,000      $10,413 - $15,619
+     B5      4,200,000       6,300,000      $15,081 - $22,621
+
+     USD figures use USD 1 = PKR 278.50 and are rounded to the nearest dollar.
+     Bands B6-B8 are confidential and held by the CEO's office.
+
+6.3  Employee referral reward: PKR 50,000 (UAE: AED 1,800; UK: £450) is paid
+     when a referred candidate completes 6 months of service. Referral rewards
+     do not apply to B7-B8 roles or to HR staff.
+
+
+
+7.  PRE-EMPLOYMENT CHECKS
+=========================
+
+7.1  Offers are conditional on: (i) verification of identity and right to work;
+     (ii) two satisfactory professional references; (iii) verification of the
+     highest qualification; and (iv) for safety-critical rail roles, a
+     fitness-for-duty assessment by an approved provider.
+
+7.2  Checks are completed within 10 working days of offer acceptance. If any
+     check fails, the offer may be withdrawn, and the candidate will be told
+     the reason where the law allows.
+
+
+8.  ONBOARDING
+==============
+
+8.1  New employees receive a welcome pack 5 working days before the start date,
+     including their first-week schedule, IT account details and the Employee
+     Handbook. On Day 1 the line manager conducts an induction; at the end of
+     week 1, HR checks that equipment, access and safety training are complete
+     (see Section 9 for records).
+
+8.2  A 90-day check-in is held with every new hire to review integration,
+     expectations and support needs.
+
+
+9.  RECORDS AND DATA PROTECTION
+===============================
+
+9.1  Applicant data is stored in the ATS only. Unsuccessful applicant data is
+     deleted after 12 months unless the candidate consents to remain in the
+     talent pool (maximum 24 months). Successful applicants' data transfers to
+     the personnel file.
+
+9.2  Interview notes and scorecards are retained for 24 months to support any
+     challenge to a hiring decision. Access is restricted to HR and the hiring
+     panel.
+
+
+10. EXCEPTIONS AND REVIEW
+=========================
+
+10.1 Exceptions require written approval from the Head of Talent Acquisition
+     and, for B4 and above, the Executive HR Committee.
+
+10.2 This policy is reviewed annually. Previous versions: v1.0 (2023-02-14),
+     v2.0 (11-03-2025), v2.1 (01/07/2026).
+
+
+--- END OF DOCUMENT VRS-HR-RP-2026-008 (v2.1) ---

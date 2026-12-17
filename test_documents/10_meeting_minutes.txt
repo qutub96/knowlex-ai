@@ -1,0 +1,165 @@
+KESTREL ANALYTICS LTD.
+INTERNAL MEETING MINUTES
+
+Meeting      : Platform Launch Readiness Review (Meeting #14)
+Document ID  : KAL-MIN-2026-010
+Version      : 1.0 (circulated for approval)
+Date         : Monday, 2026-09-14
+Time         : 14:00 - 15:25 (PKT, UTC+5)
+Location     : Meeting Room "Nilgiri", 3rd Floor, Blue Area, Islamabad / Teams link
+Chair        : Hira Mansoor (Head of Product)
+Minute-taker : Daniel Okonkwo-Pace (Programme Coordinator)
+
+
+ATTENDEES
+---------
+Present  : Hira Mansoor (HM), Daniel Okonkwo-Pace (DO), Bilal Karim (BK, Engineering Lead),
+           Sofia Lindgren-Abbas (SL, QA Manager), Umair Tahir (UT, DevOps),
+           Mei-Ling Zhou (MZ, Customer Success), Rafael Quintero (RQ, Finance Partner)
+Apologies: Nasreen Baig (NB, Security Officer) - sent written update, see item 4
+Absent   : none
+
+
+AGENDA
+------
+1. Minutes and actions from Meeting #13 (2026-08-31)
+2. Release 3.0 status and defect trend
+3. Infrastructure and cost forecast
+4. Security review findings
+5. Launch communications and customer onboarding
+6. Any other business
+
+
+--------------------------------------------------------------------------------
+1. MINUTES AND ACTIONS FROM MEETING #13
+--------------------------------------------------------------------------------
+
+The minutes of Meeting #13 were approved without changes. Of the 6 actions
+carried over, 5 are closed. Action A13-04 (load-test report) remains open and
+is rescheduled to item 2 below.
+
+
+
+--------------------------------------------------------------------------------
+2. RELEASE 3.0 STATUS AND DEFECT TREND
+--------------------------------------------------------------------------------
+
+BK reported that feature development is complete: 41 of 41 planned user stories
+are merged. The release candidate RC2 was cut on 09/09/2026.
+
+SL presented the defect summary:
+
+    Severity     Open (14-Sep)   Open (31-Aug)   Target for go-live
+    ----------   -------------   -------------   ------------------
+    Critical          0               2                 0
+    High              3               9                 <= 2
+    Medium           17              26                <= 20
+    Low              32              35                no limit
+    ----------   -------------   -------------   ------------------
+    TOTAL            52              72
+
+Discussion: SL noted that 2 of the 3 High defects relate to report export
+(CSV files with non-ASCII characters, e.g. names with umlauts or apostrophes
+such as "O'Brien" and "Müller-López"). BK is confident both will be fixed by
+2026-09-18. The remaining High defect (dashboard timeout above 5,000 rows) needs
+an architecture change and may not be ready; HM asked for a decision by Friday.
+
+The load test (A13-04) was completed on 2026-09-11. The platform sustained
+1,200 concurrent users with a median response time of 410 ms and a 95th
+percentile of 1.35 s, within the target of 1.5 s. UT noted that CPU utilisation
+peaked at 78%.
+
+DECISION D-01: Go-live date remains 2026-10-05 (Monday), subject to the High
+defect count being at most 2 at the Go / No-Go meeting on 10/01/2026.
+
+
+
+--------------------------------------------------------------------------------
+3. INFRASTRUCTURE AND COST FORECAST
+--------------------------------------------------------------------------------
+
+RQ presented the forecast for the first 12 months after launch:
+
+    Item                          Monthly (USD)    12 months (USD)
+    ---------------------------   -------------    ---------------
+    Cloud compute and storage         18,400           220,800
+    Monitoring and logging             2,350            28,200
+    Third-party licences               4,100            49,200
+    Support tooling                    1,250            15,000
+    ---------------------------   -------------    ---------------
+    TOTAL                             26,100           313,200
+
+The budget approved in Q2 was USD 335,000, leaving a headroom of USD 21,800
+(6.5%). In Pakistani rupees the 12-month forecast is approximately
+PKR 87,226,200 (at USD 1 = PKR 278.50). RQ warned that if usage grows 25% faster
+than forecast, the compute line would exceed the approved budget by around
+EUR 9,000.
+
+UT proposed reserved-instance pricing, which could reduce compute cost by 20%
+to 30%. HM agreed to consider it after launch, once real usage data exists.
+
+    **  ACTION A14-03: UT to prepare a reserved-instance comparison by 2026-10-30. **
+
+
+
+--------------------------------------------------------------------------------
+4. SECURITY REVIEW FINDINGS
+--------------------------------------------------------------------------------
+
+NB's written update was read out by DO. The penetration test (completed
+2026-09-08) found 0 critical, 1 high and 4 medium findings. The high-severity
+issue is an insufficient rate limit on the password-reset endpoint; the fix is
+in RC3. NB requests that the go-live is not approved until the retest has
+passed.
+
+WARNING: Go-live must not proceed if the security retest of the password-reset
+fix has not passed. (Raised by NB; supported by the chair.)
+
+DECISION D-02: Security retest is a mandatory go-live criterion.
+
+
+5. LAUNCH COMMUNICATIONS AND CUSTOMER ONBOARDING
+------------------------------------------------
+
+MZ confirmed that 38 customers are in the early-access programme and that 27
+(71.1%) have completed the onboarding webinar. The customer announcement e-mail
+will be sent on 2026-10-06, the day after launch. MZ requested release notes
+in plain language by 09-30-2026.
+
+SL asked whether the help-centre articles had been updated; MZ said 12 of 19
+are done.
+
+
+
+6. ANY OTHER BUSINESS
+---------------------
+
+- DO reminded the team that the office will be closed on 2026-11-09 (Iqbal Day).
+- BK proposed a post-launch retrospective; agreed for 20/10/2026.
+- No other business.
+
+
+--------------------------------------------------------------------------------
+ACTION REGISTER
+--------------------------------------------------------------------------------
+
+ID      Action                                         Owner   Due          Status
+------  ---------------------------------------------  ------  -----------  ------
+A14-01  Fix the two High export defects (CSV encoding)  BK      2026-09-18   Open
+A14-02  Decide on dashboard timeout fix (go / defer)    BK/HM   09/18/2026   Open
+A14-03  Reserved-instance cost comparison               UT      2026-10-30   Open
+A14-04  Security retest of password-reset fix           NB      2026-09-28   Open
+A14-05  Plain-language release notes                    MZ      09-30-2026   Open
+A14-06  Update remaining 7 help-centre articles         MZ      01/10/2026   Open
+A13-04  Load-test report (carried over)                 UT      2026-09-11   CLOSED
+
+
+NEXT MEETING
+------------
+Meeting #15 (Go / No-Go): Thursday, 2026-10-01 at 10:00 PKT, Room "Nilgiri".
+
+The meeting closed at 15:25.
+
+Minutes prepared by D. Okonkwo-Pace on 2026-09-14; reviewed by H. Mansoor on 2026-09-15.
+
+=== END OF DOCUMENT KAL-MIN-2026-010 (v1.0) ===

@@ -1,0 +1,228 @@
+================================================================================
+PROJECT IMPLEMENTATION PLAN
+Project Lighthouse - ERP Consolidation Programme
+Tamarind Bay Manufacturing Ltd.
+================================================================================
+
+Document ID    : TBM-PMO-IP-2026-005
+Version        : 1.3 (Approved)
+Date issued    : 2026-02-20
+Document owner: Programme Management Office (PMO)
+Project manager: Zainab Qureshi
+Sponsor        : Alistair Pemberton, Chief Operating Officer
+Classification : Internal - Project Team and Steering Committee
+
+
+--------------------------------------------------------------------------------
+REVISION HISTORY
+--------------------------------------------------------------------------------
+Ver.  Date         Author            Change
+1.0   12/01/2026   Z. Qureshi        First draft for sponsor review
+1.1   30/01/2026   Z. Qureshi        Added risk register and RACI
+1.2   2026-02-10   M. Delgado        Technical architecture assumptions updated
+1.3   02-20-2026   Z. Qureshi        Budget re-baselined; contingency raised to 12.5%
+
+
+1. EXECUTIVE SUMMARY
+--------------------------------------------------------------------------------
+
+Tamarind Bay Manufacturing Ltd. currently runs three separate enterprise
+resource planning (ERP) systems, one for each of its plants in Karachi,
+Gdańsk and Monterrey. Month-end close takes 11 working days, inventory data is
+reconciled by hand, and reporting to the Board relies on spreadsheets. Project
+Lighthouse will replace all three systems with a single cloud ERP platform
+supplied by Orbis Systems BV, and will migrate approximately 4.2 million master
+and transactional records.
+
+The project is planned over 39 weeks to go-live, from the kick-off on Monday
+2026-03-02 (formal launch meeting to be held on 03-03-2026), followed by 9 weeks
+of hypercare ending on 2027-01-29. Go-live is scheduled for 2026-11-30. The total approved budget is
+USD 1,850,000 (approx. EUR 1,712,963 or PKR 515,225,000 at the reference rates
+EUR 1.00 = USD 1.08 and USD 1.00 = PKR 278.50).
+
+Expected benefits (see Section 9): month-end close reduced from 11 to 5 working
+days, inventory accuracy raised from 91.5% to 98.0%, and annual run-cost
+savings of roughly USD 310,000 from year two.
+
+
+
+2. OBJECTIVES AND SCOPE
+--------------------------------------------------------------------------------
+
+2.1 Objectives
+
+  - Consolidate Finance, Procurement, Inventory and Production Planning onto a
+    single platform.
+  - Establish one global chart of accounts and one item master.
+  - Provide real-time dashboards for plant managers and the Board.
+  - Retire the legacy systems (KRC-ERP, GDN-ERP and MTY-ERP) by 2027-03-31.
+
+2.2 In scope
+
+  a) Finance and controlling (general ledger, accounts payable/receivable)
+  b) Procurement and supplier management
+  c) Inventory and warehouse management in all three plants
+  d) Production planning and shop-floor reporting (MES interface)
+
+2.3 Out of scope
+
+  a) Customer relationship management (CRM) - separate initiative in 2027
+  b) Payroll and HR systems
+  c) Replacement of plant-floor equipment or PLC hardware
+
+NOTE: Any change to scope must follow the change-control procedure in Section 8.
+
+
+3. WORK BREAKDOWN AND SCHEDULE
+--------------------------------------------------------------------------------
+
+The project is organised in five phases. Dates are Monday-to-Friday working
+periods; public holidays are excluded from effort estimates but not from
+calendar dates.
+
++-------+----------------------------+------------+------------+-------+
+| Phase | Name                       | Start      | End        | Weeks |
++-------+----------------------------+------------+------------+-------+
+| 1     | Initiation and Planning    | 2026-03-02 | 2026-04-10 |   6   |
+| 2     | Solution Design            | 2026-04-13 | 2026-06-05 |   8   |
+| 3     | Build and Configure        | 2026-06-08 | 2026-08-14 |  10   |
+| 4     | Data Migration and Testing | 2026-08-17 | 2026-10-23 |  10   |
+| 5     | Training and Cutover       | 2026-10-26 | 2026-11-27 |   5   |
++-------+----------------------------+------------+------------+-------+
+| Go-live (cutover weekend ends)     | 2026-11-30 |            |       |
+| Hypercare                          | 2026-11-30 | 2027-01-29 |   9   |
++-------+----------------------------+------------+------------+-------+
+
+3.1 Key milestones
+
+  M1  Project charter signed ............................. 06/03/2026
+  M2  Design authority approves blueprint ................ 2026-06-05
+  M3  First configuration demo to plant managers ......... 2026-07-17
+  M4  User acceptance testing (UAT) sign-off ............. 10-23-2026
+  M5  Go / No-Go decision ................................ 2026-11-20
+  M6  Go-live ............................................ 2026-11-30
+  M7  Hypercare exit ..................................... 2027-01-29
+
+3.2 Phase 3 work packages (example of level-3 breakdown)
+
+  3.2.1  Finance configuration ........... owner: Ingrid Solheim
+  3.2.2  Procurement configuration ....... owner: Mateo Delgado
+  3.2.3  Inventory and warehouse ......... owner: Tariq Mehmood
+  3.2.4  Integrations (MES, banks, EDI) ... owner: Mateo Delgado
+  3.2.5  Reporting and dashboards ........ owner: Chloe Dubois (Orbis)
+
+
+4. BUDGET
+--------------------------------------------------------------------------------
+
+All amounts in USD. Contingency is calculated as 12.5% of the base budget of
+USD 1,645,000 (rounded).
+
+Category                         Amount (USD)    Share of total
+-------------------------------  ------------    --------------
+Software licences (3 years)           520,000            28.1%
+Implementation services               640,000            34.6%
+Data migration                        180,000             9.7%
+Training and change management         95,000             5.1%
+Infrastructure and integration        210,000            11.4%
+Contingency                           205,000            11.1%
+-------------------------------  ------------    --------------
+TOTAL                               1,850,000           100.0%
+
+Local-currency commitments: the Gdańsk plant's share of services is
+€214,500; the Karachi plant's training and travel costs are PKR 8,750,000.
+Both are included in the figures above.
+
+Spend to date as of 2026-02-20: USD 38,400 (2.1%).
+
+
+5. ROLES AND RESPONSIBILITIES (RACI)
+--------------------------------------------------------------------------------
+
+R = Responsible, A = Accountable, C = Consulted, I = Informed
+
+Activity                 Sponsor  PM   Tech Lead  Finance Lead  Change Lead  Vendor
+Approve budget              A      R       C           C            I          I
+Blueprint sign-off          A      R       R           C            C          C
+Data migration              I      A       R           C            I          R
+UAT coordination            I      A       C           R            R          C
+Training delivery           I      A       I           C            R          R
+Go / No-Go decision         A      R       C           C            C          C
+
+
+6. RISK REGISTER (TOP 6)
+--------------------------------------------------------------------------------
+
+ID   Risk                                   Prob.  Impact  Rating  Owner
+R1   Data quality worse than expected        High   High    16     Tech Lead
+R2   Key users unavailable during UAT        Med    High    12     PM
+R3   Vendor resource turnover                Med    Med      9     Vendor PM
+R4   PKR/EUR exchange-rate movement >5%      Med    Med      9     Finance Lead
+R5   Scope creep from plant requests         High   Med     12     Sponsor
+R6   Network latency at Karachi plant        Low    High     8     Tech Lead
+
+WARNING: R1 is rated 16 (the highest). If the duplicate-record rate exceeds
+6.0% after the first migration trial (planned 2026-08-28), the Steering
+Committee must decide whether to delay Phase 5 by up to 3 weeks.
+
+
+
+7. GOVERNANCE AND COMMUNICATION
+--------------------------------------------------------------------------------
+
+* Steering Committee: first Tuesday of every month, 10:00 (UTC+1), chaired by
+  Alistair Pemberton.
+* Weekly status report: issued every Friday by 16:00 to all stakeholders.
+* Design Authority: meets every Wednesday during Phases 2 and 3.
+* Daily stand-up (15 minutes) during Phases 4 and 5.
+
+Escalation path: Workstream lead -> Project manager -> Sponsor -> Steering
+Committee. Issues unresolved after 5 working days must be escalated.
+
+
+8. CHANGE CONTROL
+--------------------------------------------------------------------------------
+
+1. Any team member may raise a Change Request (CR) in the PMO tracker.
+2. The PM assesses impact on cost, schedule and risk within 3 working days.
+3. CRs under USD 10,000 and with no schedule impact are approved by the PM.
+4. All other CRs require Steering Committee approval.
+5. Approved CRs are added to the baseline and noted in the revision history.
+
+
+9. SUCCESS MEASURES
+--------------------------------------------------------------------------------
+
+Measure                         Baseline     Target      Measured at
+Month-end close (working days)  11           5           2027-01-29
+Inventory accuracy              91.5%        98.0%       2027-01-29
+Manual journal entries/month    1,240        < 300       2027-01-29
+Legacy systems retired          0 of 3       3 of 3      2027-03-31
+Budget variance                 n/a          within 5%   at project closure
+
+
+10. ASSUMPTIONS AND DEPENDENCIES
+--------------------------------------------------------------------------------
+
+Assumptions:
+  - Plant managers will release two key users each for 60% of their time
+    during Phases 3 and 4.
+  - Orbis Systems BV delivers the configured sandbox by 2026-05-29.
+  - No major acquisitions or reorganisations occur before go-live.
+
+Dependencies:
+  - IT Security approval of the cloud tenancy (policy TBM-IT-SP-2025-011).
+  - Completion of the Karachi network upgrade (separate budget: PKR 14,200,000).
+
+
+11. APPROVALS
+--------------------------------------------------------------------------------
+
+Role                     Name                      Date
+Project Sponsor          Alistair Pemberton        2026-02-20
+Project Manager          Zainab Qureshi            2026-02-20
+Finance Lead             Ingrid Solheim            20/02/2026
+Technical Lead           Mateo Delgado             02-20-2026
+
+
+=== END OF DOCUMENT TBM-PMO-IP-2026-005 (v1.3) ===

@@ -1,0 +1,189 @@
+================================================================================
+BUSINESS CONTINUITY PLAN (BCP)
+Orbit Pay Services Ltd. - Digital Payments and Merchant Settlement
+================================================================================
+
+Document ID      : OPS-BCP-2026-014
+Version          : 4.0
+Effective date   : 2026-05-18
+Plan owner       : Head of Operational Resilience, Valentina Oyelaran-Hassan
+Executive sponsor: Chief Operating Officer, Kareem Abdelhadi
+Next test        : 2026-11-12 (full failover exercise)
+Classification   : Confidential - Business Continuity Team only
+
+Revision history
+  v1.0  14/03/2023  V. Oyelaran-Hassan  First issue
+  v2.0  2024-01-22  V. Oyelaran-Hassan  Added cloud failover scenario
+  v3.0  11-06-2025  K. Abdelhadi        Alternate site moved to Karachi DR centre
+  v4.0  2026-05-18  V. Oyelaran-Hassan  New BIA figures; ransomware playbook
+
+
+1. PURPOSE AND SCOPE
+--------------------------------------------------------------------------------
+
+1.1  This plan describes how Orbit Pay Services Ltd. ("Orbit Pay") will keep its
+     critical services running, or restore them quickly, during and after a
+     disruptive event. Orbit Pay processes about 1.9 million card and wallet
+     transactions per day for 7,400 merchants in Pakistan and the UAE, so even
+     short outages have a direct financial and regulatory impact.
+
+1.2  The plan covers: people, premises, technology, suppliers and data for the
+     Islamabad head office, the Karachi data-centre and disaster-recovery (DR)
+     site, and the Dubai sales office.
+
+1.3  Out of scope: individual product launch plans and the Cyber Incident
+     Response Plan (OPS-SEC-IR-2026-009), which is activated in parallel when an
+     event is security-related.
+
+
+2. BUSINESS IMPACT ANALYSIS (BIA)
+--------------------------------------------------------------------------------
+
+The BIA ranks each service by criticality. RTO = Recovery Time Objective (maximum
+tolerable downtime); RPO = Recovery Point Objective (maximum tolerable data loss).
+
+  Service                     Tier   RTO        RPO        Loss per hour of outage
+  --------------------------  -----  ---------  ---------  -----------------------
+  Card authorisation          1      30 min     0 min      USD 42,000
+  Merchant settlement         1      4 hours    15 min     USD 18,500
+  Mobile wallet               1      1 hour     5 min      USD 27,000
+  Merchant dashboard          2      8 hours    1 hour     USD 3,200
+  Customer support desk       2      8 hours    4 hours    USD 2,100
+  Regulatory reporting        3      48 hours   24 hours   USD 900
+  Corporate e-mail            3      24 hours   4 hours    USD 600
+
+Note: the USD 42,000 hourly loss for card authorisation equals approximately
+EUR 38,889 or PKR 11,697,000 (at EUR 1 = USD 1.08; USD 1 = PKR 278.50).
+
+
+3. RISK SCENARIOS
+--------------------------------------------------------------------------------
+
+The plan addresses six scenarios, selected from the enterprise risk register:
+
+  S1  Loss of the Islamabad head office (fire, flood, access denied)
+  S2  Failure of the primary data centre or a major cloud region
+  S3  Ransomware or other destructive cyber attack
+  S4  Loss of a critical supplier (card network gateway, telecoms carrier)
+  S5  Pandemic or other event preventing staff from attending offices
+  S6  Prolonged power or internet outage (more than 4 hours)
+
+WARNING: In scenario S3, do NOT restore systems from backup until the Cyber
+Incident Response Team confirms the environment is clean. Restoring too early
+may re-infect recovered systems.
+
+
+4. ACTIVATION AND ESCALATION
+--------------------------------------------------------------------------------
+
+4.1  Any manager who believes an event may breach an RTO must call the
+     Duty Incident Manager on +92 51 5550 0911 (24 hours a day).
+
+4.2  The Duty Incident Manager classifies the event:
+
+     Level     Description                                   Decision-maker
+     --------  --------------------------------------------  ------------------
+     Level 1   Minor, contained; no Tier 1 impact            Duty Manager
+     Level 2   Tier 1 service degraded; RTO at risk          Head of Resilience
+     Level 3   Tier 1 service down; BCP formally activated   COO
+
+4.3  On Level 3, the Business Continuity Team (BCT) convenes within 30 minutes,
+     virtually if necessary, using the bridge line listed in Appendix A.
+
+
+
+5. ROLES AND CONTACTS
+--------------------------------------------------------------------------------
+
+  Role                       Primary                       Deputy
+  -------------------------  ----------------------------  ---------------------
+  BCT Leader                 Kareem Abdelhadi (COO)        Valentina Oyelaran-H.
+  Technology recovery        Sana Waheed-Lindqvist (CTO)   Omar Tiwari
+  Communications             Beatrix Okonkwo-Reid          Jahanzeb Malik
+  Finance and treasury       Rohan Deshpande-Alvi          Elena Voronova
+  HR and staff welfare       Mehreen Zaidi                 Callum O'Driscoll
+  Legal and regulatory       Adaeze Fontaine-Rauf          Tariq Hussain
+
+(Fictional names and numbers. Contact numbers are held in the secure BCP app and
+in the printed wallet card issued to each BCT member.)
+
+
+
+6. RECOVERY STRATEGIES
+--------------------------------------------------------------------------------
+
+6.1  Technology (S2, S3, S6)
+
+     - Card authorisation runs active-active across Islamabad and Karachi.
+       If one site fails, traffic moves automatically; the target failover time
+       is less than 5 minutes.
+     - Databases replicate synchronously between sites (RPO 0) for Tier 1
+       services, and asynchronously every 5 minutes to a cloud region.
+     - Immutable, offline backups are taken nightly and retained for 35 days.
+     - The Karachi DR site has diesel generators for 72 hours of operation
+       at full load and a refuelling contract with a 6-hour response.
+
+6.2  People and premises (S1, S5)
+
+     - If the head office is unavailable, 85 critical staff relocate to the
+       Karachi DR site or work from home using company-managed laptops.
+       Seats available at Karachi: 60; the remaining 25 work remotely.
+     - Staff are notified through the mass-notification tool by SMS, e-mail and
+       the mobile app. Staff must reply "SAFE" or "NEED HELP" within 30 minutes.
+
+6.3  Suppliers (S4)
+
+     - Card authorisation has two gateways (Primary: Nexus Payments Switch;
+       Secondary: Calyx Interchange). Contract terms require 99.95% availability.
+     - Telecoms: three carriers (two fibre, one microwave). Failover is automatic.
+
+6.4  Communications
+
+     - Regulator (State Bank) must be notified within 1 hour of a Level 3
+       activation. Merchants are told through the status page and SMS within
+       30 minutes. Media enquiries are handled solely by Communications.
+
+
+
+7. RECOVERY PRIORITY AND SEQUENCE
+--------------------------------------------------------------------------------
+
+  Order   Action                                             Owner
+  ------  -------------------------------------------------  -------------------
+  1       Confirm staff safety and form the BCT              BCT Leader
+  2       Restore card authorisation and wallet services     Technology recovery
+  3       Restore merchant settlement and reconciliation     Finance / Technology
+  4       Open customer support desk (reduced hours)         HR and operations
+  5       Restore dashboards, reporting and e-mail           Technology recovery
+  6       Post-incident review within 10 working days        Head of Resilience
+
+
+
+8. TESTING AND MAINTENANCE
+--------------------------------------------------------------------------------
+
+  Exercise                          Frequency     Last run      Result
+  --------------------------------  ------------  ------------  ----------------
+  Call-tree test                    Quarterly     2026-08-20    94% reached in 30 min
+  Tabletop (ransomware)             Twice yearly  2026-03-04    Passed; 6 actions
+  Backup restore test               Monthly       2026-09-01    Passed
+  Full failover (Karachi)           Annually      2025-11-13    Passed; RTO 22 min
+  Work-from-home capacity test      Annually      2026-02-17    Passed (85 of 85)
+
+The plan is reviewed at least once a year, and after every Level 3 activation,
+major organisational change, or failed test. The annual budget for resilience
+activities in 2026 is USD 640,000 (PKR 178,240,000), of which USD 210,000 is
+reserved for the November failover exercise.
+
+
+
+APPENDIX A - EMERGENCY BRIDGE AND REFERENCES
+--------------------------------------------------------------------------------
+
+  BCT conference bridge : +92 51 5550 0922, PIN 4471#  (fictional)
+  Status page           : status.orbitpay.example
+  Related documents     : OPS-SEC-IR-2026-009 (Cyber Incident Response)
+                          OPS-IT-DR-2025-004   (Disaster Recovery Runbook)
+                          OPS-HR-WFH-2024-002  (Remote Working Policy)
+
+=== END OF DOCUMENT OPS-BCP-2026-014 (v4.0) ===
