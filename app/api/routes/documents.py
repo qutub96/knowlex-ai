@@ -1,4 +1,3 @@
-
 import logging
 from io import BytesIO
 from pathlib import PurePosixPath
@@ -111,13 +110,25 @@ async def upload_document(
 
     try:
         db.add(document)
-        db.commit()
+
+        # Write the row inside the current transaction.
+        # This assigns database-generated values without committing.
+        db.flush()
+
+        # Load persisted values before the transaction is committed.
         db.refresh(document)
+
+        # Build the response before commit so no ORM access is required
+        # after the database transaction becomes durable.
+        response = DocumentResponse.model_validate(document)
+
+        # The database record is now committed.
+        db.commit()
 
     except Exception as exc:
         db.rollback()
 
-        # Remove the physical file if database persistence fails.
+        # The transaction did not commit successfully, so remove the file.
         try:
             storage.delete(storage_key)
         except Exception:
@@ -133,4 +144,4 @@ async def upload_document(
             detail="Unable to save document metadata.",
         ) from exc
 
-    return document
+    return response
